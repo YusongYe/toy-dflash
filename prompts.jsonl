@@ -1,0 +1,133 @@
+{"prompt": "Explain throughput in an online inference system."}
+{"prompt": "Explain KV cache in simple terms."}
+{"prompt": "What is speculative decoding?"}
+{"prompt": "Describe the difference between latency and throughput."}
+{"prompt": "Why can batching improve GPU utilization?"}
+{"prompt": "Explain candidate retrieval and ranking."}
+{"prompt": "What does a feature store do?"}
+{"prompt": "Explain continuous batching."}
+{"prompt": "What is model quantization?"}
+{"prompt": "Explain self-attention in simple terms."}
+{"prompt": "Why is p99 latency important?"}
+{"prompt": "Describe an end-to-end ML serving pipeline."}
+{"prompt": "What is the prefill phase of LLM inference?"}
+{"prompt": "What is the decode phase of LLM inference?"}
+{"prompt": "Why is decoding memory bandwidth bound?"}
+{"prompt": "Explain time to first token."}
+{"prompt": "Explain inter-token latency."}
+{"prompt": "What is paged attention?"}
+{"prompt": "How does vLLM manage GPU memory?"}
+{"prompt": "What is tensor parallelism?"}
+{"prompt": "What is pipeline parallelism?"}
+{"prompt": "Explain the difference between data and model parallelism."}
+{"prompt": "What is a draft model in speculative decoding?"}
+{"prompt": "How does rejection sampling keep speculative decoding lossless?"}
+{"prompt": "What is the acceptance rate in speculative decoding?"}
+{"prompt": "Explain medusa heads for parallel decoding."}
+{"prompt": "How does EAGLE differ from a standard draft model?"}
+{"prompt": "Why do draft models reuse target hidden states?"}
+{"prompt": "Explain tree attention for speculative decoding."}
+{"prompt": "What is a verification step in speculative decoding?"}
+{"prompt": "Explain greedy decoding."}
+{"prompt": "How does temperature affect sampling?"}
+{"prompt": "Explain top-p sampling."}
+{"prompt": "Explain top-k sampling."}
+{"prompt": "What is beam search and when is it used?"}
+{"prompt": "Why does repetition happen in language model output?"}
+{"prompt": "Explain INT8 versus FP16 inference."}
+{"prompt": "What is weight-only quantization?"}
+{"prompt": "Explain GPTQ in simple terms."}
+{"prompt": "Explain AWQ quantization."}
+{"prompt": "What is a calibration dataset for quantization?"}
+{"prompt": "How does quantization affect accuracy?"}
+{"prompt": "What is knowledge distillation?"}
+{"prompt": "Explain pruning of neural networks."}
+{"prompt": "What is LoRA fine-tuning?"}
+{"prompt": "How are LoRA adapters served at inference time?"}
+{"prompt": "Explain QLoRA."}
+{"prompt": "What is gradient accumulation?"}
+{"prompt": "Explain gradient checkpointing."}
+{"prompt": "What is mixed precision training?"}
+{"prompt": "Explain the role of a learning rate schedule."}
+{"prompt": "Why is warmup used at the start of training?"}
+{"prompt": "Explain the AdamW optimizer."}
+{"prompt": "What is weight decay used for?"}
+{"prompt": "Explain gradient clipping."}
+{"prompt": "What is cross entropy loss?"}
+{"prompt": "Explain perplexity as a metric."}
+{"prompt": "What is teacher forcing?"}
+{"prompt": "Explain on-policy versus off-policy training data."}
+{"prompt": "Why does training on model generated data help distillation?"}
+{"prompt": "Explain layer normalization."}
+{"prompt": "What is RMSNorm and why is it used?"}
+{"prompt": "Explain residual connections."}
+{"prompt": "What does a feedforward block do in a transformer?"}
+{"prompt": "Explain multi-head attention."}
+{"prompt": "What is grouped query attention?"}
+{"prompt": "Explain multi-query attention."}
+{"prompt": "What are rotary position embeddings?"}
+{"prompt": "Why do transformers need positional information?"}
+{"prompt": "Explain causal masking in attention."}
+{"prompt": "What is bidirectional attention?"}
+{"prompt": "Explain the difference between encoder and decoder models."}
+{"prompt": "What is a mask token and how is it used?"}
+{"prompt": "Explain flash attention."}
+{"prompt": "Why is attention quadratic in sequence length?"}
+{"prompt": "Explain sliding window attention."}
+{"prompt": "What is a context window?"}
+{"prompt": "How does context length affect memory use?"}
+{"prompt": "Explain KV cache eviction strategies."}
+{"prompt": "What is prefix caching?"}
+{"prompt": "Explain prompt caching benefits."}
+{"prompt": "What is chunked prefill?"}
+{"prompt": "Explain the tradeoff between batch size and latency."}
+{"prompt": "What is a scheduler in an inference server?"}
+{"prompt": "Explain request queuing in model serving."}
+{"prompt": "What is head of line blocking?"}
+{"prompt": "Explain autoscaling for ML services."}
+{"prompt": "What is a cold start problem in model serving?"}
+{"prompt": "Explain load balancing across GPU replicas."}
+{"prompt": "Why do we monitor GPU utilization?"}
+{"prompt": "Explain SLO and SLA for an inference service."}
+{"prompt": "What metrics matter for an LLM serving system?"}
+{"prompt": "Explain observability for ML systems."}
+{"prompt": "What is shadow deployment?"}
+{"prompt": "Explain canary rollout for a model."}
+{"prompt": "What is A/B testing for recommendations?"}
+{"prompt": "Explain online versus offline evaluation."}
+{"prompt": "What is training serving skew?"}
+{"prompt": "Explain data drift and concept drift."}
+{"prompt": "How do you detect a degraded model in production?"}
+{"prompt": "Explain a two tower retrieval model."}
+{"prompt": "What is approximate nearest neighbor search?"}
+{"prompt": "Explain HNSW indexing."}
+{"prompt": "What is a vector database used for?"}
+{"prompt": "Explain embedding based retrieval."}
+{"prompt": "What is retrieval augmented generation?"}
+{"prompt": "Explain chunking strategies for RAG."}
+{"prompt": "How do you evaluate a RAG system?"}
+{"prompt": "Explain reranking in a search pipeline."}
+{"prompt": "What is a cascade ranking architecture?"}
+{"prompt": "Explain click through rate prediction."}
+{"prompt": "What is negative sampling?"}
+{"prompt": "Explain embedding tables in recommendation models."}
+{"prompt": "Why are recommendation models memory heavy?"}
+{"prompt": "Explain caching strategies for recommendations."}
+{"prompt": "What is a feature pipeline?"}
+{"prompt": "Explain batch versus streaming feature computation."}
+{"prompt": "What is point in time correctness?"}
+{"prompt": "Explain idempotency in data pipelines."}
+{"prompt": "What is backfilling in a data pipeline?"}
+{"prompt": "Explain checkpointing in distributed training."}
+{"prompt": "How do you shard a large model across GPUs?"}
+{"prompt": "Explain all reduce in distributed training."}
+{"prompt": "What is ZeRO optimizer sharding?"}
+{"prompt": "Explain CPU offloading for large models."}
+{"prompt": "What is unified memory on Apple Silicon?"}
+{"prompt": "Explain why Metal differs from CUDA for ML."}
+{"prompt": "How do you profile an inference bottleneck?"}
+{"prompt": "Explain roofline analysis for GPU kernels."}
+{"prompt": "What is kernel fusion and why does it help?"}
+{"prompt": "Explain operator overhead in eager mode."}
+{"prompt": "What does torch compile do?"}
+{"prompt": "Explain CUDA graphs for inference."}

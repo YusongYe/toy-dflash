@@ -1,0 +1,8 @@
+{"prompt": "Explain KV cache in two short paragraphs."}
+{"prompt": "Why does speculative decoding need a verification step?"}
+{"prompt": "What limits decode throughput on a single GPU?"}
+{"prompt": "Explain how batching changes tail latency."}
+{"prompt": "Describe how an inference server handles many concurrent requests."}
+{"prompt": "Why do smaller draft models make speculative decoding faster?"}
+{"prompt": "Explain the memory cost of long context inference."}
+{"prompt": "How would you reduce time to first token?"}
